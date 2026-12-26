@@ -27,3 +27,12 @@ Do not change GoDaddy DNS or email records for this update.
 
 
 Latest repair: added visible Surat and Ahmedabad office cards with Google Maps directions. Destination enquiry links and the main enquiry form now navigate directly to WhatsApp using +91 7778082193, avoiding popup blockers. Customers still review and tap Send in WhatsApp.
+
+
+WHATSAPP LINK REPAIR (26 DEC 2026)
+- Uses WhatsApp's api.whatsapp.com/send endpoint with phone=917778082193.
+- Destination cards now have direct WhatsApp URLs in their href attributes as well as JavaScript handling.
+- Main enquiry form opens WhatsApp with the customer's submitted details.
+- Customers must tap Send inside WhatsApp; the website cannot send messages silently.
+- If WhatsApp says the number is not on WhatsApp, verify that +91 7778082193 is registered and active on WhatsApp Business.
+- After publishing, refresh the site; if an old installed PWA is cached, close it and reopen or clear its website data.
