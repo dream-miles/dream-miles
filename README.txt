@@ -24,3 +24,6 @@ UPLOAD
 4. Open https://www.dreammiles.co.in and refresh. If an installed app shows old content, close and reopen it.
 
 Do not change GoDaddy DNS or email records for this update.
+
+
+Latest repair: added visible Surat and Ahmedabad office cards with Google Maps directions. Destination enquiry links and the main enquiry form now navigate directly to WhatsApp using +91 7778082193, avoiding popup blockers. Customers still review and tap Send in WhatsApp.

@@ -106,3 +106,14 @@ footer{background:#171717;color:#fff}
 .office-contact span{color:#626262}.office-contact>a{color:#D92032;font-weight:700;text-decoration:none}
 .office-contact .office-whatsapp{background:#D92032;color:#fff;padding:10px 14px;border-radius:5px}
 @media(max-width:650px){.office-grid{grid-template-columns:1fr}.office-contact{flex-direction:column;gap:10px;text-align:center}}
+
+/* Office locations and contact */
+.offices-section{background:#fff;}
+.office-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;}
+.office-card{padding:25px;border:1px solid #eadadd;border-radius:8px;background:#fff;box-shadow:0 8px 24px rgba(23,23,23,.05);}
+.office-card h3{margin:0 0 12px;font:600 24px 'Playfair Display',serif;color:#171717;}
+.office-card p{margin:0 0 16px;color:#50545a;font-size:14px;line-height:1.7;}
+.office-map,.office-contact a{color:#D92032;font-weight:700;text-decoration:none;}
+.office-contact{margin-top:22px;padding:18px 20px;background:#FFF4F5;border-radius:8px;color:#171717;line-height:1.8;}
+.office-contact a{margin:0 5px;}
+@media(max-width:700px){.office-grid{grid-template-columns:1fr;}}
