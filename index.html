@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102d46">
+  <meta name="description" content="Discover holidays and plan your next journey with Dream Miles.">
+  <title>Dream Miles | Your Journey Begins Here</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><img class="brand-logo" src="dream-miles-logo.jpeg" alt="Dream Miles — where travel begins with a dream"></a>
+    <a class="nav-cta" id="navWhatsApp" href="#">Chat with us</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">TRAVEL • EXPLORE • EXPERIENCE</p>
+        <h1>Make every mile<br><em>memorable.</em></h1>
+        <p>Discover handpicked holidays, inspiring destinations and trips designed around you.</p>
+        <a class="button" href="#enquiry">Plan my trip <span>→</span></a>
+      </div>
+      <div class="hero-photo" role="img" aria-label="Beautiful tropical holiday destination"></div>
+    </section>
+
+    <section class="section" id="destinations">
+      <div class="section-heading"><div><p class="eyebrow">WHERE TO NEXT?</p><h2>Explore destinations</h2></div><p>Find a place that feels like your kind of escape.</p></div>
+      <div class="destination-grid">
+        <article class="destination vietnam"><span>ASIA</span><h3>Vietnam</h3><p>Culture, coastlines & unforgettable experiences</p></article>
+        <article class="destination korea"><span>ASIA</span><h3>South Korea</h3><p>Modern cities, heritage & vibrant culture</p></article>
+        <article class="destination thailand"><span>ASIA</span><h3>Thailand</h3><p>Island life, food & tropical escapes</p></article>
+        <article class="destination europe"><span>EUROPE</span><h3>Europe</h3><p>Iconic cities and scenic journeys</p></article>
+      </div>
+    </section>
+
+    <section class="section packages" id="packages">
+      <div class="section-heading"><div><p class="eyebrow">TRAVEL YOUR WAY</p><h2>Holiday experiences</h2></div><p>Tell us what inspires you. We'll help shape the details.</p></div>
+      <div class="package-grid">
+        <article class="package-card"><div class="package-icon">🌴</div><h3>Family holidays</h3><p>Easy, memorable getaways for everyone.</p></article>
+        <article class="package-card"><div class="package-icon">💑</div><h3>Honeymoon escapes</h3><p>Thoughtful experiences for two.</p></article>
+        <article class="package-card"><div class="package-icon">🧭</div><h3>Custom itineraries</h3><p>A trip built around your interests and pace.</p></article>
+      </div>
+    </section>
+
+    <section class="enquiry-wrap" id="enquiry">
+      <div class="enquiry-intro"><p class="eyebrow">LET'S PLAN SOMETHING GREAT</p><h2>Your next journey<br>starts with a hello.</h2><p>Share a few details and our travel team can help you plan your holiday.</p><div class="contact-note">No obligation • Personalised assistance</div></div>
+      <form id="enquiryForm" class="enquiry-form">
+        <label>Your name<input name="name" required placeholder="Enter your name"></label>
+        <label>Mobile number<input name="mobile" required inputmode="tel" placeholder="+91"></label>
+        <label>Where would you like to go?<input name="destination" placeholder="e.g. Vietnam, Korea, Europe"></label>
+        <div class="form-row"><label>Travel date<input name="date" type="date"></label><label>Travellers<input name="travellers" type="number" min="1" value="2"></label></div>
+        <label>Anything else we should know?<textarea name="notes" rows="3" placeholder="Duration, budget, preferences..."></textarea></label>
+        <button class="button submit" type="submit">Send enquiry on WhatsApp →</button>
+        <small class="form-help">Your message will open in WhatsApp for you to review and send.</small>
+      </form>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><img class="brand-logo footer-logo" src="dream-miles-logo.jpeg" alt="Dream Miles"></a><p>Travel more. Worry less. Make memories.<br><a class="footer-email" href="mailto:sales@dreammiles.co.in">sales@dreammiles.co.in</a></p><small>© <span id="year"></span> Dream Miles</small></footer>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
