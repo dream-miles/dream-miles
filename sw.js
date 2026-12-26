@@ -1,4 +1,4 @@
-const CACHE_NAME = "dream-miles-complete-catalogue-v4";
+const CACHE_NAME = "dream-miles-clean-catalogue-v5";
 const CORE = ["./", "./index.html", "./styles.css", "./config.js", "./app.js", "./manifest.json", "./dream-miles-logo.jpeg", "./icon-180.png", "./icon-192.png", "./icon-512.png"];
 self.addEventListener("install", event => event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(CORE))));
 self.addEventListener("activate", event => event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(key => key !== CACHE_NAME).map(key => caches.delete(key))))));
