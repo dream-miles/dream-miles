@@ -1,5 +1,5 @@
-const CACHE_NAME = "dream-miles-clean-catalogue-v5";
-const CORE = ["./", "./index.html", "./styles.css", "./config.js", "./app.js", "./manifest.json", "./dream-miles-logo.jpeg", "./icon-180.png", "./icon-192.png", "./icon-512.png"];
+const CACHE_NAME = "dream-miles-offices-v6";
+const CORE = ["./", "./index.html", "./styles.css", "./config.js", "./app.js", "./manifest.json", "./dream-miles-logo.jpeg", "./icon-180.png", "./icon-192.png", "./icon-512.png", "./kashmir.jpg", "./kedarnath.jpg", "./amarnath.jpg", "./jagannath-puri.jpg"];
 self.addEventListener("install", event => event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(CORE))));
 self.addEventListener("activate", event => event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(key => key !== CACHE_NAME).map(key => caches.delete(key))))));
 self.addEventListener("fetch", event => {
