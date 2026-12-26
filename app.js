@@ -1,38 +1,47 @@
-const wa = String(window.DREAM_MILES_WHATSAPP || "").replace(/\D/g, "");
-const waReady = /^\d{10,15}$/.test(wa);
-const waUrl = (message) => `https://api.whatsapp.com/send?phone=${wa}&text=${encodeURIComponent(message)}`;
-const nav = document.getElementById("navWhatsApp");
-if (nav) {
-  nav.href = waReady ? waUrl("Hello Dream Miles! I would like help planning a trip.") : "#enquiry";
-  nav.target = "_self"; nav.rel = "noopener";
-  if (!waReady) nav.textContent = "Send an enquiry";
-}
-document.getElementById("year").textContent = new Date().getFullYear();
-document.querySelectorAll("[data-destination]").forEach(link => {
-  link.addEventListener("click", (event) => {
-    const destination = link.dataset.destination || "";
-    const field = document.querySelector('[name="destination"]');
-    if (field) field.value = destination;
-    if (waReady) {
-      event.preventDefault();
-      window.location.href = waUrl(`Hello Dream Miles! I am interested in a holiday to ${destination}. Please share details and a quotation.`);
-    }
+(() => {
+  const phone = '917778082193'; // WhatsApp format: country code + number, digits only
+  const makeWhatsAppUrl = message => `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
+  const year = document.getElementById('year');
+  if (year) year.textContent = new Date().getFullYear();
+
+  document.querySelectorAll('[data-wa]').forEach(link => {
+    link.href = makeWhatsAppUrl(link.dataset.wa || 'Hello Dream Miles! I would like help planning a trip.');
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
   });
-});
-document.getElementById("enquiryForm").addEventListener("submit", (event) => {
-  event.preventDefault();
-  if (!waReady) { alert("WhatsApp contact number is not configured. Please call +91 7778082193."); return; }
-  const data = new FormData(event.currentTarget);
-  const msg = [
-    "Hello Dream Miles! I would like to plan a trip.",
-    `Name: ${data.get("name") || "Not provided"}`,
-    `Mobile: ${data.get("mobile") || "Not provided"}`,
-    `Destination: ${data.get("destination") || "Not decided"}`,
-    `Travel date: ${data.get("date") || "Flexible"}`,
-    `Travellers: ${data.get("travellers") || "Not specified"}`,
-    `Details: ${data.get("notes") || "None"}`
-  ].join("\n");
-  // Same-tab navigation avoids mobile popup blockers; WhatsApp opens for the customer to review and send.
-  window.location.href = waUrl(msg);
-});
-if ("serviceWorker" in navigator) window.addEventListener("load", () => navigator.serviceWorker.register("./sw.js").catch(()=>{}));
+
+  document.querySelectorAll('[data-destination]').forEach(card => {
+    card.addEventListener('click', event => {
+      event.preventDefault();
+      const destination = card.dataset.destination || 'a holiday';
+      const message = `Hello Dream Miles! I am interested in ${destination}. Please share details and a personalised quotation.\n\nThank you.`;
+      window.location.assign(makeWhatsAppUrl(message));
+    });
+  });
+
+  const form = document.getElementById('enquiryForm');
+  if (form) form.addEventListener('submit', event => {
+    event.preventDefault();
+    if (!form.reportValidity()) return;
+    const data = new FormData(form);
+    const message = [
+      'Hello Dream Miles! I would like to plan a trip.',
+      `Name: ${data.get('name') || 'Not provided'}`,
+      `Mobile: ${data.get('mobile') || 'Not provided'}`,
+      `Destination: ${data.get('destination') || 'Not decided'}`,
+      `Travel date: ${data.get('date') || 'Flexible'}`,
+      `Travellers: ${data.get('travellers') || 'Not specified'}`,
+      `Additional details: ${data.get('notes') || 'None'}`
+    ].join('\n');
+    // Same-tab navigation is intentional: it avoids iOS popup blocking.
+    window.location.assign(makeWhatsAppUrl(message));
+  });
+
+  const menu = document.querySelector('.menu-toggle');
+  const nav = document.querySelector('.topbar nav');
+  if (menu && nav) menu.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    menu.setAttribute('aria-expanded', String(open));
+  });
+  if ('serviceWorker' in navigator) window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => {}));
+})();
