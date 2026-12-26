@@ -58,3 +58,19 @@ footer{background:#171717;color:#fff}
 .footer-email{color:#ff9da8}
 .form-help{color:#626262}
 ::selection{background:#f8cbd0;color:#171717}
+
+/* Expanded destination catalogue */
+.destination-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.destination-enquire{display:inline-block;align-self:flex-start;margin-top:14px;padding:9px 12px;border-radius:4px;background:#D92032;color:#fff;text-decoration:none;font-size:11px;font-weight:700}
+.destination-enquire:hover{background:#171717}
+.catalogue-note{margin:22px 0 0;color:#666;font-size:13px}
+.bali{background-image:url('https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=700&q=80')}
+.singapore{background-image:url('https://images.unsplash.com/photo-1525625293386-3f8f99389edd?auto=format&fit=crop&w=700&q=80')}
+.dubai{background-image:url('https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=700&q=80')}
+.malaysia{background-image:url('https://images.unsplash.com/photo-1596422846543-75c6fc197f07?auto=format&fit=crop&w=700&q=80')}
+.maldives{background-image:url('https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=700&q=80')}
+.japan{background-image:url('https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=700&q=80')}
+.albania{background-image:url('https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=700&q=80')}
+.india{background-image:url('https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=700&q=80')}
+@media(max-width:900px){.destination-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.destination-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}

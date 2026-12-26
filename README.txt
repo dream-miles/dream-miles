@@ -1,18 +1,29 @@
-DREAM MILES STARTER APP
+DREAM MILES — COMPLETE DESTINATION CATALOGUE UPDATE
 
-1) Your WhatsApp number (91 77780 82193), email (sales@dreammiles.co.in), and uploaded Dream Miles logo are already configured.
-2) Review the text, destinations and photos in index.html and styles.css.
-3) Test by opening index.html in a browser. For service-worker/PWA testing, use a local web server or deploy it over HTTPS.
-4) To publish free, create a GitHub account, create a public repository, upload all files, then enable GitHub Pages in repository Settings > Pages > Deploy from a branch > main > /root.
-5) Open the GitHub Pages URL on your phone. Use browser menu > Add to Home Screen (iPhone: Share > Add to Home Screen).
-6) Later, replace sample destinations with real packages, verified prices, terms and your official contact details.
+This package contains the complete customer-facing website files for GitHub Pages.
 
-This is a starter website/PWA, not a live booking engine. It does not process payments or confirm hotel/flight inventory. WhatsApp enquiries are sent only after the customer reviews and presses Send.
+Included international destinations:
+Vietnam (with Northern, Central, Phu Quoc and Southern journeys), Thailand, Bali, Singapore, Dubai, Malaysia, Maldives, South Korea, Japan, Europe and Albania.
 
+Included India catalogue:
+India domestic holidays, Kashmir, Manali, Himachal Pradesh, Char Dham Yatra, Do Dham Yatra, and Vaishnav Temple Tour covering Mathura, Vrindavan, Puri, Champaran and additional destinations on request.
 
-VIETNAM CATALOGUE UPDATE
-The website now includes Vietnam destination cards for Northern, Central, Phu Quoc and Southern Vietnam. Public prices are intentionally not displayed. Each Enquire for best price link pre-fills the enquiry form and sends the customer to WhatsApp for review.
+Features:
+- Package prices are not displayed.
+- Destination enquiry links prefill the enquiry form.
+- Enquiries open WhatsApp for the customer to review and send.
+- Dream Miles logo and app icons are included.
+- Red, black and white theme is retained.
+- Service worker cache version is updated.
 
+WHATSAPP CONFIGURATION
+config.js contains the configured business WhatsApp number. Check it before publishing.
 
-BRAND UPDATE
-This version applies Dream Miles red (#D92032), black (#171717), white and soft pink accents across the website. The supplied logo, Vietnam catalogue, no-public-price approach and enquiry workflow are retained. Upload/replace the files in the repository root and commit the changes. The service-worker cache version is bumped to refresh the updated styling.
+GITHUB PAGES UPLOAD
+1. Extract this ZIP.
+2. Upload all files inside this ZIP directly to the root of the GitHub repository (the same level as index.html).
+3. Replace existing files when prompted and commit the changes.
+4. Wait for GitHub Pages deployment to complete.
+5. Open https://www.dreammiles.co.in and refresh. If an installed app shows old content, close and reopen it or remove/reinstall it to refresh the service worker and icon.
+
+Do not upload this folder as a nested folder. Do not change GoDaddy DNS or email records for this catalogue update.
