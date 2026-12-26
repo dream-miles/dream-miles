@@ -4,3 +4,57 @@
 @media(max-width:700px){.topbar{padding:0 5vw;height:68px}.hero{grid-template-columns:1fr;padding:48px 6vw 35px;gap:30px}.hero-photo{height:245px}.section{padding:55px 6vw}.section-heading{display:block}.destination-grid{grid-template-columns:repeat(2,1fr)}.destination{min-height:220px}.package-grid{grid-template-columns:1fr}.enquiry-wrap{grid-template-columns:1fr;padding:55px 6vw;gap:25px}footer{padding:30px 6vw;display:grid;gap:12px}}
 
 .brand-logo{display:block;width:190px;height:auto;max-height:58px;object-fit:contain}.footer-logo{width:170px;max-height:68px;object-fit:contain}.footer-email{color:#e7c995;text-decoration:none}
+
+.vietnam-catalogue{background:#fff}
+.vietnam-hero{min-height:300px;border-radius:6px;padding:38px;display:flex;align-items:center;color:#fff;background:linear-gradient(90deg,rgba(10,35,54,.9),rgba(10,35,54,.35)),url('https://images.unsplash.com/photo-1505881502353-a1986-add376?auto=format&fit=crop&w=1500&q=85') center/cover}
+.vietnam-hero>div{max-width:510px}.vietnam-hero h3{font:600 clamp(30px,4vw,44px) 'Playfair Display',serif;margin:8px 0}.vietnam-hero p:not(.eyebrow){line-height:1.8;color:#edf2f5}.catalogue-heading{margin-top:65px}
+.vietnam-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.vietnam-card{border:1px solid #e5e9ec;border-radius:5px;overflow:hidden;background:#fff;box-shadow:0 8px 24px rgba(16,45,70,.05)}
+.vietnam-card>img{width:100%;height:220px;object-fit:cover;display:block}
+.vietnam-card-body{padding:23px}.card-kicker{font-size:9px;letter-spacing:2px;color:#a27b3d;font-weight:700}
+.vietnam-card h3{font:600 25px 'Playfair Display',serif;margin:9px 0}.vietnam-card p,.vietnam-card li{font-size:13px;line-height:1.65;color:#647381}
+.vietnam-card ul{padding-left:18px;margin:12px 0 18px}.text-link{color:#102d46;font-weight:700;text-decoration:none;font-size:13px;border-bottom:1px solid #c89d58;padding-bottom:4px}
+.catalogue-footer{margin-top:28px;padding:30px;background:#f6f4ef;text-align:center}.catalogue-footer h3{font:600 25px 'Playfair Display',serif;margin:0 0 8px}.catalogue-footer p{font-size:14px;color:#657583}
+@media(max-width:700px){.vietnam-hero{padding:25px;min-height:340px}.vietnam-grid{grid-template-columns:1fr}.vietnam-card>img{height:205px}}
+
+
+/* DREAM MILES — logo-aligned red, black and white brand system */
+:root{
+  --navy:#D92032;
+  --ink:#171717;
+  --muted:#626262;
+  --cream:#FFF4F5;
+  --gold:#D92032;
+}
+body{color:#171717;background:#fff}
+.topbar{background:#fff;border-bottom:1px solid #f0e4e5}
+.brand{color:#171717}
+.brand-mark{color:#D92032}
+.nav-cta{color:#D92032;border-color:#D92032}
+.nav-cta:hover{background:#D92032;color:#fff}
+.hero{background:#171717;color:#fff}
+.hero h1 em{color:#ffb9c1}
+.hero .eyebrow,.eyebrow{color:#D92032}
+.hero .eyebrow{color:#ff9da8}
+.button{background:#D92032;color:#fff;border:1px solid #D92032}
+.button:hover{background:#B91829;border-color:#B91829}
+.hero-photo{border-radius:8px}
+.section-heading h2,.enquiry-intro h2{color:#171717}
+.destination{border-radius:8px}
+.packages{background:#FFF4F5}
+.package-card{border:1px solid #f0dadd;border-radius:8px}
+.package-icon{color:#D92032}
+.enquiry-wrap{background:#FFF4F5}
+.enquiry-form{border:1px solid #f0dadd;border-radius:8px}
+.enquiry-form input:focus,.enquiry-form textarea:focus{outline:2px solid #D92032;border-color:#D92032}
+.contact-note{color:#D92032}
+.vietnam-hero{border-radius:8px}
+.vietnam-card{border:1px solid #f0dadd;border-radius:8px}
+.card-kicker{color:#D92032}
+.text-link{color:#D92032;border-color:#D92032}
+.catalogue-footer{background:#FFF4F5;border:1px solid #f0dadd;border-radius:8px}
+footer{background:#171717;color:#fff}
+.footer-brand{color:#fff}
+.footer-email{color:#ff9da8}
+.form-help{color:#626262}
+::selection{background:#f8cbd0;color:#171717}

@@ -1,4 +1,4 @@
-const CACHE = "dream-miles-v1";
+const CACHE = "dream-miles-v2";
 const FILES = ["./", "./index.html", "./styles.css", "./config.js", "./app.js", "./manifest.json", "./dream-miles-logo.jpeg"];
 self.addEventListener("install", event => event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(FILES))));
 self.addEventListener("fetch", event => {

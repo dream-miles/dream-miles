@@ -8,3 +8,11 @@ DREAM MILES STARTER APP
 6) Later, replace sample destinations with real packages, verified prices, terms and your official contact details.
 
 This is a starter website/PWA, not a live booking engine. It does not process payments or confirm hotel/flight inventory. WhatsApp enquiries are sent only after the customer reviews and presses Send.
+
+
+VIETNAM CATALOGUE UPDATE
+The website now includes Vietnam destination cards for Northern, Central, Phu Quoc and Southern Vietnam. Public prices are intentionally not displayed. Each Enquire for best price link pre-fills the enquiry form and sends the customer to WhatsApp for review.
+
+
+BRAND UPDATE
+This version applies Dream Miles red (#D92032), black (#171717), white and soft pink accents across the website. The supplied logo, Vietnam catalogue, no-public-price approach and enquiry workflow are retained. Upload/replace the files in the repository root and commit the changes. The service-worker cache version is bumped to refresh the updated styling.

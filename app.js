@@ -4,6 +4,12 @@ const nav = document.getElementById("navWhatsApp");
 if (waReady) nav.href = `https://wa.me/${wa}`;
 else { nav.href = "#enquiry"; nav.textContent = "Send an enquiry"; }
 document.getElementById("year").textContent = new Date().getFullYear();
+document.querySelectorAll("[data-destination]").forEach(link => {
+  link.addEventListener("click", () => {
+    const destinationField = document.querySelector('[name="destination"]');
+    if (destinationField) destinationField.value = link.dataset.destination;
+  });
+});
 document.getElementById("enquiryForm").addEventListener("submit", (event) => {
   event.preventDefault();
   if (!waReady) {
